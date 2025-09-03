@@ -1,0 +1,56 @@
+@font-face {
+    font-family: nintendo;
+    src: url(Pretendo.ttf);
+    
+}
+body{
+    background-color: red;
+}
+
+.logo p{
+display: inline;
+position: relative;
+bottom: 25px;
+font-family: nintendo;
+font-size: 100px;
+color: red;
+border: red 10px solid;
+border-radius: 100px;
+padding: 12px;
+}
+
+.logo img{
+    width: 170px;
+    height: 150px;
+}
+.logo{
+    display: block;
+    margin: auto;
+    text-align: center;
+    background-color: white;
+    border: solid red 10px;
+    height: 180px;
+}
+
+.xbox img{
+    width: 600px;
+
+}
+.xbox{
+    background-color: white;
+    display: inline-block;
+}
+.xbox h1{
+    text-align: center;
+    fon
+}
+.xbox p{
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    
+    
+
+}
+
+
